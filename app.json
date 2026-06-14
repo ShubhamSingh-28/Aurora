@@ -25,7 +25,10 @@
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.aurora.healthcompanion",
-      "permissions": ["RECORD_AUDIO", "INTERNET"]
+      "permissions": [
+        "RECORD_AUDIO",
+        "INTERNET"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png",
@@ -39,6 +42,12 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4e52a716-35c5-4e99-9b2a-64b56154e9c3"
+      }
     }
   }
 }
